@@ -8,7 +8,7 @@
 🚀 &nbsp;On the hunt for my **first internship** — ready to build real things  
 💻 &nbsp;**Junior Software Architect** · Full Stack Developer  
 ⚡ &nbsp;Passionate about **low-level programming** and full-stack development  
-😄 &nbsp;Find me as **meabdelk** everywhere
+
 
 # 💻 Tech Stack:
 
